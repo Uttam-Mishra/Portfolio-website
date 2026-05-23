@@ -1,21 +1,20 @@
 {
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1"
   },
   "dependencies": {
     "@react-three/drei": "latest",
     "@react-three/fiber": "latest",
-    "@vitejs/plugin-react": "latest",
     "framer-motion": "latest",
     "gsap": "latest",
     "lucide-react": "latest",
+    "next": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "three": "latest",
-    "vite": "latest"
+    "three": "latest"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "latest",
